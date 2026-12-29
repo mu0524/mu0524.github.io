@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="自動調色流程：讀題後計算配方，加料攪拌，再量色；色碼相同就交卷，不同就把誤差記下來，回到計算配方" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f5f5f5"/></linearGradient><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter><clipPath id="c"><rect x="10" y="10" width="940" height="310" rx="18"/></clipPath><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="#454545" stroke-width="1.5"/></marker></defs>
+<rect x="10" y="10" width="940" height="310" rx="18" fill="url(#g)" stroke="#e6e6e6" stroke-width="1.5"/>
+<g clip-path="url(#c)" filter="url(#b)"><ellipse cx="850" cy="300" rx="150" ry="50" fill="#e6e6e6"/><ellipse cx="90" cy="40" rx="130" ry="36" fill="#eee"/></g>
+<g fill="#fff" stroke="#c7c7c7" stroke-width="1.5"><rect x="40" y="70" width="144" height="96" rx="14"/><rect x="224" y="70" width="144" height="96" rx="14"/><rect x="408" y="70" width="144" height="96" rx="14"/><rect x="592" y="70" width="144" height="96" rx="14"/></g>
+<rect x="776" y="70" width="144" height="96" rx="14" fill="#454545"/>
+<g text-anchor="middle" font-size="20" font-weight="700" fill="#454545"><text x="112" y="112">讀題</text><text x="296" y="112">計算配方</text><text x="480" y="112">加料攪拌</text><text x="664" y="112">量色</text><text x="848" y="112" fill="#fff">交卷</text></g>
+<g text-anchor="middle" font-size="14" fill="#6b6b6b"><text x="112" y="140">目標色與顏料</text><text x="296" y="140">挑最接近的組合</text><text x="480" y="140">需要時倒掉一半</text><text x="664" y="140">讀取畫布顏色</text><text x="848" y="140" fill="#e6e6e6">色碼完全相同</text></g>
+<g fill="none" stroke="#454545" stroke-width="1.5" marker-end="url(#a)"><path d="M186 118H221"/><path d="M370 118H405"/><path d="M554 118H589"/><path d="M738 118H773"/><path d="M664 168V244Q664 256 652 256H308Q296 256 296 244V171"/></g>
+<text x="755" y="58" text-anchor="middle" font-size="14" fill="#454545">相同</text>
+<rect x="370" y="234" width="220" height="44" rx="22" fill="#fff" stroke="#c7c7c7" stroke-width="1.5"/><text x="480" y="262" text-anchor="middle" font-size="16" fill="#454545">不同：記下誤差再算</text>
+</svg>
