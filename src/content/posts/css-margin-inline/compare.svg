@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="margin: 0 auto 會設定四邊，上下變成 0、左右變成 auto；margin-inline: auto 只設定左右，上下維持原本的值" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" text-anchor="middle">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F5F5F5"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#929292" flood-opacity="0.13"/></filter>
+  </defs>
+  <g id="left">
+    <rect x="24" y="20" width="444" height="392" rx="16" fill="url(#mist)" stroke="#E6E6E6" stroke-width="1.5" filter="url(#shadow)"/>
+    <text x="246" y="66" font-family="'JetBrains Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#454545">margin: 0 auto</text>
+    <text x="246" y="98" font-size="17" fill="#6b6b6b">四邊都被設定</text>
+    <rect x="64" y="124" width="364" height="216" rx="12" fill="#C7C7C7" stroke="#454545" stroke-width="1.5"/>
+    <rect x="156" y="178" width="180" height="108" rx="10" fill="#FFFFFF" stroke="#929292"/>
+    <text x="246" y="239" font-size="20" font-weight="700" fill="#454545">標題</text>
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#454545">
+      <text x="246" y="158">0</text><text x="246" y="320">0</text><text x="110" y="239">auto</text><text x="382" y="239">auto</text>
+    </g>
+    <text x="246" y="380" font-size="18" font-weight="500" fill="#454545">上下間距跟著歸零</text>
+  </g>
+  <g id="right">
+    <rect x="492" y="20" width="444" height="392" rx="16" fill="url(#mist)" stroke="#E6E6E6" stroke-width="1.5" filter="url(#shadow)"/>
+    <text x="714" y="66" font-family="'JetBrains Mono',Consolas,monospace" font-size="24" font-weight="700" fill="#454545">margin-inline: auto</text>
+    <text x="714" y="98" font-size="17" fill="#6b6b6b">只設定左右</text>
+    <rect x="532" y="124" width="364" height="216" rx="12" fill="#FFFFFF" stroke="#929292" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <rect x="532" y="178" width="92" height="108" fill="#C7C7C7"/><rect x="804" y="178" width="92" height="108" fill="#C7C7C7"/>
+    <rect x="624" y="178" width="180" height="108" rx="10" fill="#FFFFFF" stroke="#929292"/>
+    <text x="714" y="239" font-size="20" font-weight="700" fill="#454545">標題</text>
+    <g font-size="17" fill="#6b6b6b"><text x="714" y="158">維持原本的值</text><text x="714" y="319">維持原本的值</text></g>
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#454545"><text x="578" y="239">auto</text><text x="850" y="239">auto</text></g>
+    <text x="714" y="380" font-size="18" font-weight="500" fill="#454545">上下間距不受影響</text>
+  </g>
+</svg>
